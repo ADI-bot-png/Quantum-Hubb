@@ -39,10 +39,8 @@ This is analogous to the NOT gate in classical bits. In Dirac notation, this fun
 
 $$
 $$
-X = \begin{bmatrix}
-  0 & 1 \\
-  1 & 0
-\end{bmatrix}
+X = \begin{bmatrix} \begin{bmatrix} 0 & 1 \end{bmatrix} \\
+    \begin{bmatrix} 1 & 0 \end{bmatrix} \end{bmatrix}
 $$
 
 $$
@@ -57,7 +55,7 @@ $$
 Unlike the X gate which flips the state, the Z gate leaves the $|0\rangle$ state unchanged and flips the sign (phase) of $|1\rangle$. In Dirac notation, this functionality of introducing a phase shift is accomplished by the matrix Z, where
 
 $$
-Z = \begin{bmatrix} \begin{bmatrix} 1 & 0 \end{bmatrix}
+Z = \begin{bmatrix} \begin{bmatrix} 1 & 0 \end{bmatrix} \\
     \begin{bmatrix} 0 & -1 \end{bmatrix} \end{bmatrix}
 $$
 

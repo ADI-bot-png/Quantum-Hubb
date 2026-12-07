@@ -51,8 +51,8 @@ $$
 Unlike the X gate which flips the state, the Z gate leaves the $|0\rangle$ state unchanged and flips the sign (phase) of $|1\rangle$. In Dirac notation, this functionality of introducing a phase shift is accomplished by the matrix Z, where
 
 $$
-Z = \begin{bmatrix} 1 & 0 \
-\ 0 & -1 \end{bmatrix}
+Z = \begin{bmatrix} 1 & 0 \end{bmatrix}
+    \begin{bmatrix} 0 & -1 \end{bmatrix}
 $$
 
 which when operated on a state alters the phase of the $|1\rangle$ component, for instance

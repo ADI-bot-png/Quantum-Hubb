@@ -266,7 +266,7 @@ $$
 
 
 ### iii) The SWAP gate
-The SWAP gate is a two-qubit operation that exchanges the quantum states of two qubits. It is purely a routing operation—if qubit \(q_0\) is in state \(\vert{}\psi\rangle\) and qubit \(q_1\) is in state \(\vert{}\phi\rangle\), applying SWAP transforms the joint state \(\vert{}\psi\rangle \otimes \vert{}\phi\rangle\) into \(\vert{}\phi\rangle \otimes \vert{}\psi\rangle\). In real quantum hardware where qubits have limited physical connectivity, SWAP gates are used to move quantum information between non-adjacent qubits (often decomposed into three alternating CNOT gates).
+The SWAP gate is a two-qubit operation that exchanges the quantum states of two qubits. It is purely a routing operation—if qubit q₀ is in state \(\vert{}\psi\rangle\) and qubit q₁ is in state \(\vert{}\phi\rangle\), applying SWAP transforms the joint state \(\vert{}\psi\rangle \otimes \vert{}\phi\rangle\) into \(\vert{}\phi\rangle \otimes \vert{}\psi\rangle\). In real quantum hardware where qubits have limited physical connectivity, SWAP gates are used to move quantum information between non-adjacent qubits (often decomposed into three alternating CNOT gates).
 
 #### Circuit Representation
 ```text
@@ -276,24 +276,34 @@ Qubit 1 (q1) ────×────
 ```
 
 #### Matrix Formation
-In the standard 2-qubit computational basis \(\{\vert{}00\rangle, \vert{}01\rangle, \vert{}10\rangle, \vert{}11\rangle\}\), this state-exchanging functionality is accomplished by the \(4 \times 4\) unitary matrix \(SWAP\), where
+In the standard 2-qubit computational basis $\{|00\rangle, |01\rangle, |10\rangle, |11\rangle\}$, this state-exchanging functionality is accomplished by the $4 \times 4$ unitary matrix $SWAP$, where
 
-\[SWAP = \begin{bmatrix} 1 & 0 & 0 & 0 \\  0 & 0 & 1 & 0 \\  0 & 1 & 0 & 0 \\  0 & 0 & 0 & 1 \end{bmatrix}\]
+$$
+SWAP = \begin{bmatrix} 
+1 & 0 & 0 & 0 \\ 
+0 & 0 & 1 & 0 \\ 
+0 & 1 & 0 & 0 \\ 
+0 & 0 & 0 & 1 
+\end{bmatrix}
+$$
 
 #### Mathematical Function
-Using Dirac outer-product notation, the SWAP operator maps every basis state \(\vert{}a, b\rangle \rightarrow \vert{}b, a\rangle\):
+Using Dirac outer-product notation, the SWAP operator maps every basis state $|a, b\rangle \rightarrow |b, a\rangle$:
 
-\[SWAP = \vert{}00\rangle\langle 00\vert{} + \vert{}01\rangle\langle 10\vert{} + \vert{}10\rangle\langle 01\vert{} + \vert{}11\rangle\langle 11\vert{}\]
+$$
+SWAP = |00\rangle\langle 00| + |01\rangle\langle 10| + |10\rangle\langle 01| + |11\rangle\langle 11|
+$$
 
-When operated on the two-qubit basis states, it leaves \(\vert{}00\rangle\) and \(\vert{}11\rangle\) unchanged while swapping \(\vert{}01\rangle\) and \(\vert{}10\rangle\):
+When operated on the two-qubit basis states, it leaves $|00\rangle$ and $|11\rangle$ unchanged while swapping $|01\rangle$ and $|10\rangle$:
 
-\[SWAP\vert{}00\rangle = \vert{}00\rangle, \quad SWAP\vert{}01\rangle = \vert{}10\rangle, \quad SWAP\vert{}10\rangle = \vert{}01\rangle, \quad SWAP\vert{}11\rangle = \vert{}11\rangle\]
+$$
+SWAP|00\rangle = |00\rangle, \quad SWAP|01\rangle = |10\rangle, \quad SWAP|10\rangle = |01\rangle, \quad SWAP|11\rangle = |11\rangle
+$$
 
 <p align="center">
-  <img src="https://github.com" width="65%">
+  <img src="https://github.com/ADI-bot-png/Quantum-Hubb/blob/main/swap_gate.png" width="65%">
 </p>
 
----
 
 ### iv) The Toffoli (CCNOT) gate
 The Toffoli gate—also known as the **Controlled-Controlled-NOT (CCNOT)** gate—is a three-qubit gate consisting of two control qubits and one target qubit. It flips the target qubit (applying an \(X\) gate) **if and only if** both control qubits are in the \(\vert{}1\rangle\) state; otherwise, all qubits remain unchanged. Because it can simulate classical NAND and AND gates reversibly, the Toffoli gate is universal for classical reversible computation and plays a major role in quantum error correction and arithmetic circuits.
@@ -337,5 +347,5 @@ CCNOT|110\rangle = |111\rangle, \quad CCNOT|111\rangle = |110\rangle, \quad \tex
 $$
 
 <p align="center">
-  <img src="https://github.com" width="65%">
+  <img src="https://github.com/ADI-bot-png/Quantum-Hubb/blob/main/toffoli_gate.png" width="65%">
 </p>

@@ -27,17 +27,19 @@ Long concept in crisp , ket are the quantum state representation of the qubit in
 
 These matrix transformations are brought upon as Analogical to the gates used in (Classical) Bit manipulation , and hence have there name as "Quantum gates" 
 
-There are two kinds of quantum gates 
+There are two kinds of quantum gates :- 
             1> Single Qubit Quantum Gates 
             2> Multi qubits Quantum Gates
 
 ## 1) Single qubit gates:
 ### i) The NOT (X) gate 
-This is analogical to the NOT gate in classical bits , 
+This is analogical to the NOT gate in classical bits , In Quantum methods , in dirac notation , this functionality of toggling the value is accomplished by the matrix X , where 
 
-
-
-
+                                                                    X = [[0 1],
+                                                                         [1 0]]
+which when operated on any state reverses it complete meaning , for instance
+                                                                
+                                                                  X|1> = |0> and vice versa
 
 
 

@@ -31,18 +31,17 @@ There are two kinds of quantum gates :-
             1> Single Qubit Quantum Gates 
             2> Multi qubits Quantum Gates
 
-## 1) Single qubit gates:
+
 ## 1) Single-Qubit Gates
 
 ### i) The NOT (X) gate
 This is analogous to the NOT gate in classical bits. In Dirac notation, this functionality of toggling the qubit's state is accomplished by the matrix X, where
 
 $$
-$$
-X = \begin{bmatrix} \begin{bmatrix} 0 & 1 \end{bmatrix} \\
-    \begin{bmatrix} 1 & 0 \end{bmatrix} \end{bmatrix}
-$$
-
+X = \begin{bmatrix} 
+0 & 1 \\ 
+1 & 0 
+\end{bmatrix}
 $$
 
 which when operated on a basis state reverses its value completely, for instance

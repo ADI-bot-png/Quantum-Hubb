@@ -35,12 +35,38 @@ There are two kinds of quantum gates :-
 ### i) The NOT (X) gate 
 This is analogical to the NOT gate in classical bits , In Quantum methods , in dirac notation , this functionality of toggling the value is accomplished by the matrix X , where 
 
-                                                                    X = [[0 1],
-                                                                         [1 0]]
+                                                              X = [[0 1],
+                                                                   [1 0]]
 which when operated on any state reverses it complete meaning , for instance
                                                                 
-                                                                  X|1> = |0> and vice versa
+                                                        X|1> = |0> and vice versa
 
+
+### ii) The Phase-Flip (Z) gate
+Unlike the X gate which flips the state, the Z gate leaves the basis state |0> unchanged and flips the sign (phase) of |1>. In quantum methods, this functionality of introducing a phase shift is accomplished by the matrix Z, where
+
+$$
+Z = \begin{bmatrix} 1 & 0 \\ 0 & -1 \end{bmatrix}
+$$
+
+which when operated on a state alters the phase of the |1> component, for instance
+
+$$
+Z|0\rangle = |0\rangle \quad \text{and} \quad Z|1\rangle = -|1\rangle
+$$
+
+### iii) The Hadamard (H) gate
+This gate has no classical analog and is used to create superposition, putting a qubit into an equal combination of both |0> and |1> states. In Dirac notation, this functionality is accomplished by the matrix H, where
+
+$$
+H = \frac{1}{\sqrt{2}} \begin{bmatrix} 1 & 1 \\ 1 & -1 \end{bmatrix}
+$$
+
+which when operated on a basis state maps it into a superposition state, for instance
+
+$$
+H|0\rangle = \frac{|0\rangle + |1\rangle}{\sqrt{2}} \quad \text{and} \quad H|1\rangle = \frac{|0\rangle - |1\rangle}{\sqrt{2}}
+$$
 
 
 

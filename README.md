@@ -11,7 +11,9 @@ So on a loose term we can say that , its realizing the Introduction/ basics to q
 
 It all starts with representing qubits' states analytically as partial mathematical distinct objects with its own characteristic property , borrowed from quantum mechanics , the notation used is the Dirac Notation , This notation gives a easy to understand method of viewing the quantum state as a matrix of complex number , and together they form the vector in a Hilbert space / Hilbert field 
 
-                        The ket representation->    |1> = [0,1]  |0> = [1,0]
+                        The ket representation->    |1> = [0 1]  |0> = [1 0]
+                        The Bra representation ->  <1| = [0      <0| = [1
+                                                          1]            0]
 
 Further curiosity to this field , function and its mechanism can be easily entertained through structural access to the internet
 

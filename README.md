@@ -265,3 +265,77 @@ $$
 
 
 
+### iii) The SWAP gate
+The SWAP gate is a two-qubit operation that exchanges the quantum states of two qubits. It is purely a routing operation—if qubit \(q_0\) is in state \(\vert{}\psi\rangle\) and qubit \(q_1\) is in state \(\vert{}\phi\rangle\), applying SWAP transforms the joint state \(\vert{}\psi\rangle \otimes \vert{}\phi\rangle\) into \(\vert{}\phi\rangle \otimes \vert{}\psi\rangle\). In real quantum hardware where qubits have limited physical connectivity, SWAP gates are used to move quantum information between non-adjacent qubits (often decomposed into three alternating CNOT gates).
+
+#### Circuit Representation
+```text
+Qubit 0 (q0) ────×────
+                 │
+Qubit 1 (q1) ────×────
+```
+
+#### Matrix Formation
+In the standard 2-qubit computational basis \(\{\vert{}00\rangle, \vert{}01\rangle, \vert{}10\rangle, \vert{}11\rangle\}\), this state-exchanging functionality is accomplished by the \(4 \times 4\) unitary matrix \(SWAP\), where
+
+\[SWAP = \begin{bmatrix} 1 & 0 & 0 & 0 \\  0 & 0 & 1 & 0 \\  0 & 1 & 0 & 0 \\  0 & 0 & 0 & 1 \end{bmatrix}\]
+
+#### Mathematical Function
+Using Dirac outer-product notation, the SWAP operator maps every basis state \(\vert{}a, b\rangle \rightarrow \vert{}b, a\rangle\):
+
+\[SWAP = \vert{}00\rangle\langle 00\vert{} + \vert{}01\rangle\langle 10\vert{} + \vert{}10\rangle\langle 01\vert{} + \vert{}11\rangle\langle 11\vert{}\]
+
+When operated on the two-qubit basis states, it leaves \(\vert{}00\rangle\) and \(\vert{}11\rangle\) unchanged while swapping \(\vert{}01\rangle\) and \(\vert{}10\rangle\):
+
+\[SWAP\vert{}00\rangle = \vert{}00\rangle, \quad SWAP\vert{}01\rangle = \vert{}10\rangle, \quad SWAP\vert{}10\rangle = \vert{}01\rangle, \quad SWAP\vert{}11\rangle = \vert{}11\rangle\]
+
+<p align="center">
+  <img src="https://github.com" width="65%">
+</p>
+
+---
+
+### iv) The Toffoli (CCNOT) gate
+The Toffoli gate—also known as the **Controlled-Controlled-NOT (CCNOT)** gate—is a three-qubit gate consisting of two control qubits and one target qubit. It flips the target qubit (applying an \(X\) gate) **if and only if** both control qubits are in the \(\vert{}1\rangle\) state; otherwise, all qubits remain unchanged. Because it can simulate classical NAND and AND gates reversibly, the Toffoli gate is universal for classical reversible computation and plays a major role in quantum error correction and arithmetic circuits.
+
+#### Circuit Representation
+```text
+Control 1 (q0) ────●────
+                   │
+Control 2 (q1) ────●────
+                   │
+Target    (q2) ────⊕────
+```
+
+#### Matrix Formation
+In the 3-qubit computational basis $\{|000\rangle, |001\rangle, |010\rangle, |011\rangle, |100\rangle, |101\rangle, |110\rangle, |111\rangle\}$, this doubly-controlled bit-flip is accomplished by the $8 \times 8$ unitary matrix $CCNOT$, where
+
+$$
+CCNOT = \begin{bmatrix} 
+1 & 0 & 0 & 0 & 0 & 0 & 0 & 0 \\ 
+0 & 1 & 0 & 0 & 0 & 0 & 0 & 0 \\ 
+0 & 0 & 1 & 0 & 0 & 0 & 0 & 0 \\ 
+0 & 0 & 0 & 1 & 0 & 0 & 0 & 0 \\ 
+0 & 0 & 0 & 0 & 1 & 0 & 0 & 0 \\ 
+0 & 0 & 0 & 0 & 0 & 1 & 0 & 0 \\ 
+0 & 0 & 0 & 0 & 0 & 0 & 0 & 1 \\ 
+0 & 0 & 0 & 0 & 0 & 0 & 1 & 0 
+\end{bmatrix}
+$$
+
+#### Mathematical Function
+Using Dirac outer-product notation, the Toffoli operator applies $I$ unless both control qubits are $|1\rangle$, in which case it applies $X$ to the target:
+
+$$
+CCNOT = \big(|00\rangle\langle 00| + |01\rangle\langle 01| + |10\rangle\langle 10|\big) \otimes I + |11\rangle\langle 11| \otimes X
+$$
+
+When operated on three-qubit basis states $|c_1, c_2, t\rangle$, it maps $|c_1, c_2, t\rangle \rightarrow |c_1, c_2, t \oplus (c_1 \cdot c_2)\rangle$:
+
+$$
+CCNOT|110\rangle = |111\rangle, \quad CCNOT|111\rangle = |110\rangle, \quad \text{and } CCNOT|c_1, c_2, t\rangle = |c_1, c_2, t\rangle \text{ for all other states}
+$$
+
+<p align="center">
+  <img src="https://github.com" width="65%">
+</p>

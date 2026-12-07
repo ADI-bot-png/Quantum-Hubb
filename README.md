@@ -23,8 +23,13 @@ Long concept in crisp , ket are the quantum state representation of the qubit in
 
 These matrix transformations are brought upon as Analogical to the gates used in (Classical) Bit manipulation , and hence have there name as "Quantum gates" 
 
-There is defined the Not gate "X"
-            Defined as 
+There are two kinds of quantum gates 
+            1> Single Qubit Quantum Gates 
+            2> Multi qubits Quantum Gates
+
+## 1> Single qubit gates:
+### i> The NOT (X) gate 
+This is analogical to the NOT gate in classical bits 
 
 
 

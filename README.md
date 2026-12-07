@@ -216,7 +216,7 @@ CNOT|00\rangle = |00\rangle, \quad CNOT|01\rangle = |01\rangle, \quad CNOT|10\ra
 $$
 
 <p align="center">
-  <img src="https://githubusercontent.com" alt="X, H, and Z Gates" width="45%">
+  <img src="https://github.com/ADI-bot-png/Quantum-Hubb/blob/main/cnot_gate.png" width="45%">
 
 </p>
 ### ii) The Controlled-Z (CZ) gate
@@ -256,6 +256,6 @@ CZ|00\rangle = |00\rangle, \quad CZ|01\rangle = |01\rangle, \quad CZ|10\rangle =
 $$
 
 <p align="center">
-  <img src="https://githubusercontent.com" alt="X, H, and Z Gates" width="45%">
+  <img src="https://github.com/ADI-bot-png/Quantum-Hubb/blob/main/cz_gate.png" width="45%">
 
 </p>

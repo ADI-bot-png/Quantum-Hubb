@@ -170,4 +170,8 @@ $$
 T|0\rangle = |0\rangle \quad \text{and} \quad T|1\rangle = e^{i\pi/4}|1\rangle
 $$
 
+<p align="center">
+  <img src="https://githubusercontent.com" alt="X, H, and Z Gates" width="45%">
+  <img src="https://githubusercontent.com" alt="Y, S, and T Gates" width="45%">
+</p>
 

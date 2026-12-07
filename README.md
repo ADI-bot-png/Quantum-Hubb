@@ -172,6 +172,6 @@ $$
 
 <p align="center">
   <img src="https://github.com/ADI-bot-png/Quantum-Hubb/blob/main/x_h_z_gates_bloch.gif" alt="X, H, and Z Gates" width="45%">
-  <img src="https://github.com/ADI-bot-png/Quantum-Hubb/blob/main/x_h_z_gates_bloch.gif" alt="Y, S, and T Gates" width="45%">
+  <img src="https://github.com/ADI-bot-png/Quantum-Hubb/blob/main/y_s_t_gates_bloch.gif" alt="Y, S, and T Gates" width="45%">
 </p>
 

@@ -35,11 +35,7 @@ There are two kinds of quantum gates :-
 ## 1) Single-Qubit Gates
 
 ### i) The NOT (X) gate
-<table>
-<tr>
-<td width="60%">
-
-This is analogous to the NOT gate in classical bits. In Dirac notation, this functionality of toggling the qubit's state is accomplished by the matrix $X$, where
+This is analogous to the NOT gate in classical bits. In Dirac notation, this functionality of toggling the qubit's state is accomplished by the matrix X, where
 
 $$
 X = \begin{bmatrix} 
@@ -54,19 +50,8 @@ $$
 X|0\rangle = |1\rangle \quad \text{and} \quad X|1\rangle = |0\rangle
 $$
 
-</td>
-<td width="40%" align="center">
-  <img src="gate_gifs/x_gate.gif" alt="NOT (X) Gate" width="320">
-</td>
-</tr>
-</table>
-
 ### ii) The Phase-Flip (Z) gate
-<table>
-<tr>
-<td width="60%">
-
-Unlike the X gate which flips the state, the Z gate leaves the $|0\rangle$ state unchanged and flips the sign (phase) of $|1\rangle$. In Dirac notation, this functionality of introducing a phase shift is accomplished by the matrix $Z$, where
+Unlike the X gate which flips the state, the Z gate leaves the $|0\rangle$ state unchanged and flips the sign (phase) of $|1\rangle$. In Dirac notation, this functionality of introducing a phase shift is accomplished by the matrix Z, where
 
 $$
 Z = \begin{bmatrix} 
@@ -81,19 +66,8 @@ $$
 Z|0\rangle = |0\rangle \quad \text{and} \quad Z|1\rangle = -|1\rangle
 $$
 
-</td>
-<td width="40%" align="center">
-  <img src="gate_gifs/z_gate.gif" alt="Pauli-Z Gate" width="320">
-</td>
-</tr>
-</table>
-
 ### iii) The Hadamard (H) gate
-<table>
-<tr>
-<td width="60%">
-
-This gate has no classical analog and is used to create superposition, putting a qubit into an equal combination of both $|0\rangle$ and $|1\rangle$ states. In Dirac notation, this functionality is accomplished by the matrix $H$, where
+This gate has no classical analog and is used to create superposition, putting a qubit into an equal combination of both $|0\rangle$ and $|1\rangle$ states. In Dirac notation, this functionality is accomplished by the matrix H, where
 
 $$
 H = \frac{1}{\sqrt{2}} \begin{bmatrix} 
@@ -108,19 +82,8 @@ $$
 H|0\rangle = \frac{|0\rangle + |1\rangle}{\sqrt{2}} \quad \text{and} \quad H|1\rangle = \frac{|0\rangle - |1\rangle}{\sqrt{2}}
 $$
 
-</td>
-<td width="40%" align="center">
-  <img src="gate_gifs/h_gate.gif" alt="Hadamard Gate" width="320">
-</td>
-</tr>
-</table>
-
 ### iv) The Pauli-Y (Y) gate
-<table>
-<tr>
-<td width="60%">
-
-The Y gate combines the actions of both the X and Z gates, meaning it flips the state of the qubit while also applying a complex phase shift. In Dirac notation, this functionality is accomplished by the matrix $Y$, where
+The Y gate combines the actions of both the X and Z gates, meaning it flips the state of the qubit while also applying a complex phase shift. In Dirac notation, this functionality is accomplished by the matrix Y, where
 
 $$
 Y = \begin{bmatrix} 
@@ -135,19 +98,8 @@ $$
 Y|0\rangle = i|1\rangle \quad \text{and} \quad Y|1\rangle = -i|0\rangle
 $$
 
-</td>
-<td width="40%" align="center">
-  <img src="gate_gifs/y_gate.gif" alt="Pauli-Y Gate" width="320">
-</td>
-</tr>
-</table>
-
 ### v) The Phase (S) gate
-<table>
-<tr>
-<td width="60%">
-
-Also known as the $\sqrt{Z}$ gate, the S gate leaves the $|0\rangle$ state unchanged and applies a quarter-turn ($90^\circ$ or $\pi/2$) phase shift to the $|1\rangle$ state. In quantum methods, this functionality is accomplished by the matrix $S$, where
+Also known as the $\sqrt{Z}$ gate, the S gate leaves the $|0\rangle$ state unchanged and applies a quarter-turn ($90^\circ$ or $\pi/2$) phase shift to the $|1\rangle$ state. In quantum methods, this functionality is accomplished by the matrix S, where
 
 $$
 S = \begin{bmatrix} 
@@ -162,19 +114,8 @@ $$
 S|0\rangle = |0\rangle \quad \text{and} \quad S|1\rangle = i|1\rangle
 $$
 
-</td>
-<td width="40%" align="center">
-  <img src="gate_gifs/s_gate.gif" alt="Phase (S) Gate" width="320">
-</td>
-</tr>
-</table>
-
 ### vi) The $\pi/8$ (T) gate
-<table>
-<tr>
-<td width="60%">
-
-The T gate is a finer phase-shift gate (equal to $\sqrt{S}$) that leaves $|0\rangle$ unchanged and shifts the phase of the $|1\rangle$ state by $45^\circ$ ($\pi/4$). It is crucial for universal quantum computation. In Dirac notation, this functionality is accomplished by the matrix $T$, where
+The T gate is a finer phase-shift gate (equal to $\sqrt{S}$) that leaves $|0\rangle$ unchanged and shifts the phase of the $|1\rangle$ state by $45^\circ$ ($\pi/4$). It is crucial for universal quantum computation. In Dirac notation, this functionality is accomplished by the matrix T, where
 
 $$
 T = \begin{bmatrix} 
@@ -188,22 +129,5 @@ which when operated on a basis state applies this smaller phase rotation to $|1\
 $$
 T|0\rangle = |0\rangle \quad \text{and} \quad T|1\rangle = e^{i\pi/4}|1\rangle
 $$
-
-</td>
-<td width="40%" align="center">
-  <img src="gate_gifs/t_gate.gif" alt="T Gate" width="320">
-</td>
-</tr>
-</table>
-
-
-
-
-
-
-
-
-
-
 
 

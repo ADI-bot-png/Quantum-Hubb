@@ -174,8 +174,8 @@ $$
 
 
 <p align="center">
-  <img src="https://github.com/ADI-bot-png/Quantum-Hubb/blob/main/x_h_z_gates_bloch.gif" alt="X, H, and Z Gates" width="45%">
-  <img src="https://github.com/ADI-bot-png/Quantum-Hubb/blob/main/y_s_t_gates_bloch.gif" alt="Y, S, and T Gates" width="45%">
+  <img src="https://github.com/ADI-bot-png/Material-Support-to-Qhubb/blob/main/x_h_z_gates_bloch.gif" alt="X, H, and Z Gates" width="45%">
+  <img src="https://github.com/ADI-bot-png/Material-Support-to-Qhubb/blob/main/y_s_t_gates_bloch.gif" alt="Y, S, and T Gates" width="45%">
 </p>
 
 ## 2) Multi-Qubit Gates
@@ -216,7 +216,7 @@ CNOT|00\rangle = |00\rangle, \quad CNOT|01\rangle = |01\rangle, \quad CNOT|10\ra
 $$
 
 <p align="center">
-  <img src="https://github.com/ADI-bot-png/Quantum-Hubb/blob/main/cnot_gate.png" width="70%">
+  <img src="https://github.com/ADI-bot-png/Material-Support-to-Qhubb/blob/main/cnot_gate.png" width="70%">
 
 </p>
 
@@ -259,7 +259,7 @@ CZ|00\rangle = |00\rangle, \quad CZ|01\rangle = |01\rangle, \quad CZ|10\rangle =
 $$
 
 <p align="center">
-  <img src="https://github.com/ADI-bot-png/Quantum-Hubb/blob/main/cz_gate.png" width="70%">
+  <img src="https://github.com/ADI-bot-png/Material-Support-to-Qhubb/blob/main/cz_gate.png" width="70%">
 
 </p>
 
@@ -301,7 +301,7 @@ SWAP|00\rangle = |00\rangle, \quad SWAP|01\rangle = |10\rangle, \quad SWAP|10\ra
 $$
 
 <p align="center">
-  <img src="https://github.com/ADI-bot-png/Quantum-Hubb/blob/main/swap_gate.png" width="70%">
+  <img src="https://github.com/ADI-bot-png/Material-Support-to-Qhubb/blob/main/swap_gate.png" width="70%">
 </p>
 
 
@@ -347,5 +347,5 @@ CCNOT|110\rangle = |111\rangle, \quad CCNOT|111\rangle = |110\rangle, \quad \tex
 $$
 
 <p align="center">
-  <img src="https://github.com/ADI-bot-png/Quantum-Hubb/blob/main/toffoli_gate.png" width="70%">
+  <img src="https://github.com/ADI-bot-png/Material-Support-to-Qhubb/blob/main/toffoli_gate.png" width="70%">
 </p>

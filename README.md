@@ -170,8 +170,74 @@ $$
 T|0\rangle = |0\rangle \quad \text{and} \quad T|1\rangle = e^{i\pi/4}|1\rangle
 $$
 
+
+
+
 <p align="center">
   <img src="https://github.com/ADI-bot-png/Quantum-Hubb/blob/main/x_h_z_gates_bloch.gif" alt="X, H, and Z Gates" width="45%">
   <img src="https://github.com/ADI-bot-png/Quantum-Hubb/blob/main/y_s_t_gates_bloch.gif" alt="Y, S, and T Gates" width="45%">
 </p>
 
+## 2) Multi-Qubit Gates
+
+### i) The Controlled-NOT (CNOT / CX) gate
+The CNOT gate operates on two qubits: a **control qubit** and a **target qubit**. It acts like a conditional classical XOR gate—if the control qubit is in state \(\vert{}1\rangle\), it flips the target qubit (applying an X gate); if the control qubit is \(\vert{}0\rangle\), it leaves the target qubit unchanged. Because it can entangle two separate qubits (such as creating Bell states), it is one of the most essential building blocks in quantum circuits.
+
+#### Circuit Representation
+```text
+Control (q0) ────●────
+                 │
+Target  (q1) ────⊕────
+```
+
+#### Matrix Formation
+In the standard 2-qubit computational basis \(\{\vert{}00\rangle, \vert{}01\rangle, \vert{}10\rangle, \vert{}11\rangle\}\), this conditional bit-flip functionality is accomplished by the 4 × 4 unitary matrix CNOT, where
+
+\[CNOT = \begin{bmatrix} 1 & 0 & 0 & 0 \\  0 & 1 & 0 & 0 \\  0 & 0 & 0 & 1 \\  0 & 0 & 1 & 0 \end{bmatrix}\]
+
+#### Mathematical Function
+Using Dirac outer-product notation, the operator projects the control qubit onto \(\vert{}0\rangle\) (doing nothing) or \(\vert{}1\rangle\) (applying X to the target):
+
+\[CNOT = \vert{}0\rangle\langle 0\vert{} \otimes I + \vert{}1\rangle\langle 1\vert{} \otimes X\]
+
+When operated on the two-qubit basis states \(\vert{}c, t\rangle\), it maps \(\vert{}c, t\rangle \rightarrow \vert{}c, c \oplus t\rangle\) (where \(\oplus\) is addition modulo 2):
+
+\[CNOT\vert{}00\rangle = \vert{}00\rangle, \quad CNOT\vert{}01\rangle = \vert{}01\rangle, \quad CNOT\vert{}10\rangle = \vert{}11\rangle, \quad CNOT\vert{}11\rangle = \vert{}10\rangle\]
+
+---
+
+### ii) The Controlled-Z (CZ) gate
+The CZ gate is a two-qubit gate that applies a phase-flip (Z gate) to the target qubit **if and only if** both the control and target qubits are in the \(\vert{}1\rangle\) state. Unlike the CNOT gate, the CZ gate is completely symmetric—it does not matter which qubit is designated as the control and which is the target. It is widely used in superconducting quantum processors (like IBM and Google hardware) because it is often easier to implement physically than CNOT.
+
+#### Circuit Representation
+```text
+Control (q0) ────●────
+                 │
+Target  (q1) ────●────
+```
+*(Alternatively drawn with a standard `[Z]` box on the target wire.)*
+
+#### Matrix Formation
+In the computational basis $\{|00\rangle, |01\rangle, |10\rangle, |11\rangle\}$, this conditional phase-shift functionality is accomplished by the diagonal $4 \times 4$ matrix $CZ$, where
+
+$$
+CZ = \begin{bmatrix} 
+1 & 0 & 0 & 0 \\ 
+0 & 1 & 0 & 0 \\ 
+0 & 0 & 1 & 0 \\ 
+0 & 0 & 0 & -1 
+\end{bmatrix}
+$$
+
+#### Mathematical Function
+Using Dirac outer-product notation, the CZ operator is expressed as:
+
+$$
+CZ = |0\rangle\langle 0| \otimes I + |1\rangle\langle 1| \otimes Z
+$$
+
+When operated on the two-qubit basis states $|c, t\rangle$, it leaves $|00\rangle$, $|01\rangle$, and $|10\rangle$ untouched while introducing a $-1$ phase factor to $|11\rangle$:
+
+$$
+CZ|00\rangle = |00\rangle, \quad CZ|01\rangle = |01\rangle, \quad CZ|10\rangle = |10\rangle, \quad CZ|11\rangle = -|11\rangle
+$$

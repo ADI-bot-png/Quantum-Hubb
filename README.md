@@ -215,7 +215,10 @@ $$
 CNOT|00\rangle = |00\rangle, \quad CNOT|01\rangle = |01\rangle, \quad CNOT|10\rangle = |11\rangle, \quad CNOT|11\rangle = |10\rangle
 $$
 
+<p align="center">
+  <img src="https://githubusercontent.com" alt="X, H, and Z Gates" width="45%">
 
+</p>
 ### ii) The Controlled-Z (CZ) gate
 The CZ gate is a two-qubit gate that applies a phase-flip (Z gate) to the target qubit **if and only if** both the control and target qubits are in the \(\vert{}1\rangle\) state. Unlike the CNOT gate, the CZ gate is completely symmetric—it does not matter which qubit is designated as the control and which is the target. It is widely used in superconducting quantum processors (like IBM and Google hardware) because it is often easier to implement physically than CNOT.
 
@@ -251,3 +254,8 @@ When operated on the two-qubit basis states $|c, t\rangle$, it leaves $|00\rangl
 $$
 CZ|00\rangle = |00\rangle, \quad CZ|01\rangle = |01\rangle, \quad CZ|10\rangle = |10\rangle, \quad CZ|11\rangle = -|11\rangle
 $$
+
+<p align="center">
+  <img src="https://githubusercontent.com" alt="X, H, and Z Gates" width="45%">
+
+</p>

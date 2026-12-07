@@ -1,5 +1,5 @@
 # Quantum-Hubb
-This is the total work/study under the Quantum field 
+This is my total study under the Quantum field 
 
 All the topics handled are in time-sequence manner as its a proof of what i have worked on:--
 
@@ -84,6 +84,12 @@ H|0\rangle = \frac{|0\rangle + |1\rangle}{\sqrt{2}} \quad \text{and} \quad H|1\r
 $$
 
 
+### Bloch Sphere Visualization ($X \rightarrow H \rightarrow Z$)
+The animation below shows a qubit starting in $|0\rangle$ and sequentially passing through the **NOT ($X$)**, **Hadamard ($H$)**, and **Pauli-Z ($Z$)** gates:
+
+<p align="center">
+  <img src="x_h_z_gates_bloch.gif" alt="Bloch Sphere Animation of X, H, and Z Gates" width="450">
+</p>
 
 
 

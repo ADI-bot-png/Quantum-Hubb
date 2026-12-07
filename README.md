@@ -38,7 +38,13 @@ There are two kinds of quantum gates :-
 This is analogous to the NOT gate in classical bits. In Dirac notation, this functionality of toggling the qubit's state is accomplished by the matrix X, where
 
 $$
-X = \begin{bmatrix} 0 & 1 \\ 1 & 0 \end{bmatrix}
+$$
+X = \begin{bmatrix}
+  0 & 1 \\
+  1 & 0
+\end{bmatrix}
+$$
+
 $$
 
 which when operated on a basis state reverses its value completely, for instance

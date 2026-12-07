@@ -171,7 +171,7 @@ T|0\rangle = |0\rangle \quad \text{and} \quad T|1\rangle = e^{i\pi/4}|1\rangle
 $$
 
 <p align="center">
-  <img src="https://githubusercontent.com" alt="X, H, and Z Gates" width="45%">
-  <img src="https://githubusercontent.com" alt="Y, S, and T Gates" width="45%">
+  <img src="[https://githubusercontent.com](https://github.com/ADI-bot-png/Quantum-Hubb/blob/main/x_h_z_gates_bloch.gif)" alt="X, H, and Z Gates" width="45%">
+  <img src="" alt="Y, S, and T Gates" width="45%">
 </p>
 

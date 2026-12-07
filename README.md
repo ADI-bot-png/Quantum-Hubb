@@ -219,6 +219,9 @@ $$
   <img src="https://github.com/ADI-bot-png/Quantum-Hubb/blob/main/cnot_gate.png" width="45%">
 
 </p>
+
+
+
 ### ii) The Controlled-Z (CZ) gate
 The CZ gate is a two-qubit gate that applies a phase-flip (Z gate) to the target qubit **if and only if** both the control and target qubits are in the \(\vert{}1\rangle\) state. Unlike the CNOT gate, the CZ gate is completely symmetric—it does not matter which qubit is designated as the control and which is the target. It is widely used in superconducting quantum processors (like IBM and Google hardware) because it is often easier to implement physically than CNOT.
 
@@ -259,3 +262,6 @@ $$
   <img src="https://github.com/ADI-bot-png/Quantum-Hubb/blob/main/cz_gate.png" width="45%">
 
 </p>
+
+
+

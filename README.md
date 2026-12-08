@@ -7,7 +7,7 @@ All the topics handled are in time-sequence manner as its a proof of what i have
 All of us studying this repository , know that The Bloch Sphere forms the basic of the Quantum field , the Hilbert space it holds and on a loose terms every aspect related to quantum is expressed through this Bloch sphere
 
 
-So on a loose term we can say that , its realizing the Introduction/ basics to quantum computation etc.
+So on a loose term we can say that , This section is about realizing the Introduction/ basics to QML and which will further integrate into fields of ERC and PQC in the coming future
 
 It all starts with representing qubits' states analytically as partial mathematical distinct objects with its own characteristic property , borrowed from quantum mechanics , the notation used is the Dirac Notation , This notation gives a easy to understand method of viewing the quantum state as a matrix of complex number , and together they form the vector in a Hilbert space / Hilbert field 
 
@@ -28,3 +28,9 @@ Long concept in crisp , ket are the quantum state representation of the qubit in
 These matrix transformations are brought upon as Analogical to the gates used in (Classical) Bit manipulation , and hence have there name as "Quantum gates" 
 
 The Quantum Gates form the base of Quantum ML and the important one are documented in and as :-- [ (Important concept documents/Quantum Gates.md)](https://github.com/ADI-bot-png/Quantum-Hubb/blob/main/Important%20concept%20documents/Quantum%20Gates.md)
+
+
+But the Quantum gates Are , after all the simple operations on the multi-state possible Qubit , which will hardly be the case when dealing with Important algorithms , It will on its own be a a series of many Quantum gates applied in some predefined right order , ,, But how is such Circuit is formed 
+
+
+This Circuit is Formed by series of transformations which will transform them through and into simple gates , this breakdown of any process into simpler methods is brought about by [SVD and Polar Decomposition]

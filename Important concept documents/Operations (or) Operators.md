@@ -39,6 +39,8 @@ $$U \approx \begin{pmatrix} 0.237 & -0.972 \\\\ 0.972 & 0.237 \end{pmatrix}$$
 
 $$\begin{pmatrix} 0.2 & 0.2 \\\\ 0.4 & 1 \end{pmatrix} \approx \begin{pmatrix} 0.237 & -0.972 \\\\ 0.972 & 0.237 \end{pmatrix} \begin{pmatrix} 1.108 & 0 \\\\ 0 & 0.108 \end{pmatrix} \begin{pmatrix} 0.393 & 0.919 \\\\ -0.919 & 0.393 \end{pmatrix}$$
 
+
+<img src="https://github.com/ADI-bot-png/Material-Support-to-Qhubb/blob/main/svd_bloch.gif" width="45%">
 ---
 
 ## 2. Polar Decomposition
@@ -68,3 +70,5 @@ $$W \approx \begin{pmatrix} 0.237 & -0.972 \\\\ 0.972 & 0.237 \end{pmatrix} \beg
 **3. Final Polar Matrix Product ($A = W J$):**
 
 $$\begin{pmatrix} 0.2 & 0.2 \\\\ 0.4 & 1 \end{pmatrix} \approx \begin{pmatrix} 0.986 & -0.164 \\\\ 0.164 & 0.986 \end{pmatrix} \begin{pmatrix} 0.263 & 0.362 \\\\ 0.362 & 0.954 \end{pmatrix}$$
+
+<img src="https://github.com/ADI-bot-png/Material-Support-to-Qhubb/blob/main/polar_bloch.gif" width="45%">

@@ -16,7 +16,7 @@ where $U$ and $V$ are unitary rotation matrices ($U^\dagger U = I$, $V^\dagger V
 
 Let's decompose matrix $A$:
 
-$$A = \begin{pmatrix} 0.2 & 0.2 \\ 0.4 & 1 \end{pmatrix}$$
+$$A = \begin{pmatrix} 0.2 & 0.2 \\\\ 0.4 & 1 \end{pmatrix}$$
 
 **1. Compute $A^T A$ to make it symmetric:**
 

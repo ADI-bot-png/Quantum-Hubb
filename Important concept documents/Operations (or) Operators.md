@@ -2,15 +2,15 @@
 
 ## 1. Singular Value Decomposition (SVD)
 
-**Intuition:**  
-SVD takes any complicated transformation and breaks it into three simple actions: rotate the axes cleanly, stretch along those axes, and rotate to the final angle. In quantum computing, this separates standard reversible gate rotations from irreversible stretching and reveals whether qubits are entangled.
+**Conceptual Overview:**  
+Quantum states represented as kets undergo matrix transformations to encode data, manipulate amplitudes, or steer a system toward a structured probabilistic outcome. While native quantum circuits rely on reversible unitary gates, complex operations—such as data embedding, measurement effects, or non-unitary layers in Quantum Machine Learning (QML)—require breaking arbitrary transformations down into executable steps. Singular Value Decomposition (SVD) factorizes any linear operator into three structured stages: an initial basis rotation, a pure directional scaling along orthogonal axes, and a final basis rotation. By isolating the scaling weights (singular values) from the unitary rotations, SVD exposes the entanglement structure across qubits and allows complex matrix operations to be systematically mapped onto quantum circuits.
 
 **Mathematical Form:**  
-Any matrix $A$ (even non-square or non-symmetric) can be factored into three matrices:
+Any matrix $A$ (including non-square or non-symmetric operators) can be decomposed into three matrices:
 
 $$A = U D V^\dagger$$
 
-where $U$ and $V$ are unitary rotation matrices ($U^\dagger U = I$, $V^\dagger V = I$), and $D$ is a diagonal matrix of non-negative real singular values ($\sigma_i \ge 0$).
+where $U$ and $V$ are unitary rotation matrices ($U^\dagger U = I$, $V^\dagger V = I$), and $D$ is a diagonal matrix containing non-negative real singular values ($\sigma_i \ge 0$).
 
 ### Step-by-Step Working (Matrix Representation)
 
@@ -43,11 +43,11 @@ $$\begin{pmatrix} 0.2 & 0.2 \\\\ 0.4 & 1 \end{pmatrix} \approx \begin{pmatrix} 0
 
 ## 2. Polar Decomposition
 
-**Intuition:**  
-Polar decomposition combines the two rotations of SVD into one, splitting a transformation into just two steps: stretch first, then rotate. In quantum computing and QML, this splits noisy operations into a pure distortion part and the closest valid unitary quantum gate.
+**Conceptual Overview:**  
+Where SVD separates a transformation into two distinct rotations sandwiching a scaling step, Polar Decomposition consolidates the operation into a direct two-stage sequence: a pure positive stretching followed by a single unitary rotation. Analogous to representing a complex number by its magnitude and phase ($r e^{i\theta}$), it partitions any square matrix transformation into its amplitude distortion and its coherent rotational alignment. Within quantum circuits and QML workflows, this provides a direct mechanism to separate reversible unitary gate evolution from non-unitary noise or contraction, enabling distorted operators to be resolved back to their nearest valid unitary gate.
 
 **Mathematical Form:**  
-Any square operator $A$ can be written as the product of a unitary operator $W$ and a positive semi-definite operator $J$:
+Any square operator $A$ can be factored into a unitary operator $W$ and a positive semi-definite operator $J$:
 
 $$A = W J$$
 

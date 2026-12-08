@@ -33,4 +33,4 @@ The Quantum Gates form the base of Quantum ML and the important one are document
 But the Quantum gates Are , after all the simple operations on the multi-state possible Qubit , which will hardly be the case when dealing with Important algorithms , It will on its own be a a series of many Quantum gates applied in some predefined right order , ,, But how is such Circuit is formed 
 
 
-This Circuit is Formed by series of transformations which will transform them through and into simple gates , this breakdown of any process into simpler methods is brought about by [SVD and Polar Decomposition]
+This Circuit is Formed by series of transformations which will transform them through and into simple gates , this breakdown of any process into simpler methods is brought about by [SVD and Polar Decomposition](https://github.com/ADI-bot-png/Quantum-Hubb/blob/main/Important%20concept%20documents/Operations%20(or)%20Operators.md)

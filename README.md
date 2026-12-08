@@ -27,9 +27,4 @@ Long concept in crisp , ket are the quantum state representation of the qubit in
 
 These matrix transformations are brought upon as Analogical to the gates used in (Classical) Bit manipulation , and hence have there name as "Quantum gates" 
 
-
-
-
-
-These matrix transformations are brought upon as Analogical to the gates used in (Classical) Bit manipulation , and hence have there name as "Quantum gates" 
-
+The Quantum Gates form the base of Quantum ML and the important one are documented in and as :--  

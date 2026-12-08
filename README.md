@@ -27,9 +27,7 @@ Long concept in crisp , ket are the quantum state representation of the qubit in
 
 These matrix transformations are brought upon as Analogical to the gates used in (Classical) Bit manipulation , and hence have there name as "Quantum gates" 
 
-The Quantum Gates form the base of Quantum ML and the important one are documented in and as :-- [ (Important concept documents/Quantum Gates.md)](https://github.com/ADI-bot-png/Quantum-Hubb/blob/main/Important%20concept%20documents/Quantum%20Gates.md)
-
-
+The [Quantum Gates](https://github.com/ADI-bot-png/Quantum-Hubb/blob/main/Important%20concept%20documents/Quantum%20Gates.md) form the base of Quantum ML
 But the Quantum gates Are , after all the simple operations on the multi-state possible Qubit , which will hardly be the case when dealing with Important algorithms , It will on its own be a a series of many Quantum gates applied in some predefined right order , ,, But how is such Circuit is formed 
 
 

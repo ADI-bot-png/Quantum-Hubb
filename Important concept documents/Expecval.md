@@ -108,7 +108,14 @@ $$\langle Z \rangle = \langle \psi \vert{} Z \vert{} \psi \rangle = \begin{pmatr
 
 ---
 
-## 3. Role in Quantum Machine Learning (QML)
+## 3. Relationship Between Projectors & Expectation Values
 
-* **Differentiable Readout:** Because $\langle \psi(\theta) \vert{} M \vert{} \psi(\theta) \rangle$ varies smoothly with gate parameters $\theta$, classical optimizers can compute analytical gradients (via the Parameter-Shift Rule) to train quantum circuits.
-* **Multi-Class Routing:** Measuring expectation values across multiple qubits ($\langle Z_1 \rangle, \dots, \langle Z_k \rangle$) or reading projector probabilities ($\langle P_i \rangle$) maps high-dimensional quantum amplitudes into classical feature vectors for downstream neural layers.
+Projectors and expectation values operate as two halves of the same measurement pipeline—one isolates outcome probabilities, while the other aggregates them into a single statistical readout:
+
+* **Projectors Extract Individual Probabilities ($\langle P_i \rangle$):** Evaluating the expectation value of a single orthogonal projector $P_i = \vert{}e_i\rangle\langle e_i\vert{}$ yields the exact Born's rule probability $p(i)$ of collapsing into basis state $\vert{}e_i\rangle$:
+
+$$\langle P_i \rangle = \langle \psi \vert{} P_i \vert{} \psi \rangle = \vert{}\langle e_i \vert{} \psi \rangle\vert{}^2 = p(i)$$
+
+* **Observables Aggregate Weighted Projectors ($\langle M \rangle$):** Via spectral decomposition ($M = \sum_i \lambda_i P_i$), any Hermitian observable's expectation value is simply the linear combination of its projector probabilities scaled by their corresponding eigenvalues $\lambda_i$:
+
+$$\langle M \rangle = \sum_i \lambda_i \langle P_i \rangle = \sum_i \lambda_i \, p(i)$$

@@ -34,3 +34,10 @@ But the Quantum gates Are , after all the simple operations on the multi-state p
 This Circuit is Formed by series of transformations which will transform them through and into simple gates , this breakdown of any process into simpler gates and so as to make Quantum Circuit is brought about by [SVD and Polar Decomposition](https://github.com/ADI-bot-png/Quantum-Hubb/blob/main/Important%20concept%20documents/Operations%20(or)%20Operators.md)  which breaks down a larger matrix transformation into its easier constituent to be applied about. On a larger scale , These form one of the important tricks in field of QML , where the features are scaled / compressed or encoded into more useful and efficient fields and spaces. 
 
 Okay , now we have applied the Qubit through multiple gates , and then we have the vector space with different weights of each state , which on squared gives the total probability (for a normalized space) , but how do we measure it ? We measure it through the method of [Expectation values](https://github.com/ADI-bot-png/Quantum-Hubb/blob/main/Important%20concept%20documents/ExpectationValue.md) and getting them on [Projectors](https://github.com/ADI-bot-png/Quantum-Hubb/blob/main/Important%20concept%20documents/Projectors.md)
+
+
+Projectors and expectation values operate as two halves of the same measurement pipeline—one isolates outcome probabilities, while the other aggregates them into a single statistical readout:
+
+* **Projectors Extract Individual Probabilities ($\langle P_i \rangle$):** Evaluating the expectation value of a single orthogonal projector $P_i = \vert{}e_i\rangle\langle e_i\vert{}$ yields the exact Born's rule probability $p(i)$ of collapsing into basis state $\vert{}e_i\rangle$:
+
+$$\langle P_i \rangle = \langle \psi \vert{} P_i \vert{} \psi \rangle = \vert{}\langle e_i \vert{} \psi \rangle\vert{}^2 = p(i)$$

@@ -31,19 +31,21 @@ To distinguish a pure state from a noisy mixed state, evaluate the **Purity** ($
 
 ## 2. Step-by-Step Working: Pure vs. Mixed Matrix Representation
 
-Consider the superposition state $\vert{}+\rangle = \frac{1}{\sqrt{2}}(\vert{}0\rangle + \vert{}1\rangle) = \begin{pmatrix} \frac{1}{\sqrt{2}} \\\\ \frac{1}{\sqrt{2}} \end{pmatrix}$ versus a $50/50$ classical coin flip between $\vert{}0\rangle$ and $\vert{}1\rangle$:
+Consider the superposition state $\vert{}+\rangle = \frac{1}{\sqrt{2}}(\vert{}0\rangle + \vert{}1\rangle)$ versus a $50/50$ classical coin flip between $\vert{}0\rangle$ and $\vert{}1\rangle$:
+
+$$\vert{}+\rangle = \begin{pmatrix} \frac{1}{\sqrt{2}} \\\\ \frac{1}{\sqrt{2}} \end{pmatrix}$$
 
 **1. Pure Superposition Density Matrix ($\rho_{\text{pure}} = \vert{}+\rangle\langle +\vert{}$):**
 
 $$\rho_{\text{pure}} = \begin{pmatrix} \frac{1}{\sqrt{2}} \\\\ \frac{1}{\sqrt{2}} \end{pmatrix} \begin{pmatrix} \frac{1}{\sqrt{2}} & \frac{1}{\sqrt{2}} \end{pmatrix} = \begin{pmatrix} 0.5 & 0.5 \\\\ 0.5 & 0.5 \end{pmatrix}$$
 
-*(Notice the non-zero off-diagonal entries $0.5$, representing active quantum phase coherence. Checking purity gives $\text{Tr}(\rho_{\text{pure}}^2) = 1$.)*
+Note the non-zero off-diagonal entries ($0.5$), representing active quantum phase coherence. Checking purity gives $\text{Tr}(\rho_{\text{pure}}^2) = 1$.
 
 **2. Maximally Mixed State Density Matrix ($\rho_{\text{mixed}} = 0.5\vert{}0\rangle\langle 0\vert{} + 0.5\vert{}1\rangle\langle 1\vert{}$):**
 
 $$\rho_{\text{mixed}} = 0.5 \begin{pmatrix} 1 & 0 \\\\ 0 & 0 \end{pmatrix} + 0.5 \begin{pmatrix} 0 & 0 \\\\ 0 & 1 \end{pmatrix} = \begin{pmatrix} 0.5 & 0 \\\\ 0 & 0.5 \end{pmatrix} = \frac{I}{2}$$
 
-*(Off-diagonal coherence terms vanish to $0$, leaving pure classical uncertainty. Checking purity gives $\text{Tr}(\rho_{\text{mixed}}^2) = 0.5^2 + 0.5^2 = 0.5 < 1$.)*
+Here, off-diagonal coherence terms vanish to $0$, leaving pure classical uncertainty. Checking purity gives $\text{Tr}(\rho_{\text{mixed}}^2) = 0.5^2 + 0.5^2 = 0.5 < 1$.
 
 ---
 
@@ -70,7 +72,11 @@ Equivalently, a single-qubit depolarizing channel can be expressed as random Pau
 
 $$\mathcal{E}_p(\rho) = \left(1 - \frac{3p}{4}\right)\rho + \frac{p}{4}\big(X\rho X + Y\rho Y + Z\rho Z\big)$$
 
-### Step-by-Step Working on $\rho_{\text{pure}} = \begin{pmatrix} 0.5 & 0.5 \\\\ 0.5 & 0.5 \end{pmatrix}$ with Noise $p = 0.4$
+### Step-by-Step Working with Noise ($p = 0.4$)
+
+Starting from our pure state matrix $\rho_{\text{pure}}$:
+
+$$\rho_{\text{pure}} = \begin{pmatrix} 0.5 & 0.5 \\\\ 0.5 & 0.5 \end{pmatrix}$$
 
 **1. Apply the Channel Formula $\mathcal{E}_{0.4}(\rho) = 0.6\rho + 0.4\left(\frac{I}{2}\right)$:**
 

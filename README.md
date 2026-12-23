@@ -3,7 +3,7 @@ This is my total study under the Quantum field
 
 All the topics handled are in time-sequence manner as its a proof of what i have worked on:--
 
-# Realizing the Bloch Sphere
+## Realizing the Bloch Sphere
 All of us studying this repository , know that The Bloch Sphere forms the basic of the Quantum field , the Hilbert space it holds and on a loose terms every aspect related to quantum is expressed through this Bloch sphere
 
 
@@ -41,3 +41,11 @@ Projectors and expectation values operate as two halves of the same measurement 
 * **Projectors Extract Individual Probabilities ($\langle P_i \rangle$):** Evaluating the expectation value of a single orthogonal projector $P_i = \vert{}e_i\rangle\langle e_i\vert{}$ yields the exact Born's rule probability $p(i)$ of collapsing into basis state $\vert{}e_i\rangle$:
 
 $$\langle P_i \rangle = \langle \psi \vert{} P_i \vert{} \psi \rangle = \vert{}\langle e_i \vert{} \psi \rangle\vert{}^2 = p(i)$$
+
+Okay after all of this , the whole of working must be completed as a sequence of operations , where the qubits are represented by wires and the certain transformations are brought by co-ordinated entangling gates , and through different workflows that are brought into light through [this file ](https://github.com/ADI-bot-png/Quantum-Hubb/blob/main/Important%20concept%20documents/Finalnail.md)
+
+And hence we have covered the Introduction to this field about how circuits are formed and how we can actually manipulate qubits and then measure it to find the value based on matrix manipulations (matrix operations) to bring about the probabilistic approach of presenting any state in a quantum state 
+
+
+## Travelling the Hilbert Space
+
